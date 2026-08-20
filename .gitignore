@@ -1,4 +1,4 @@
-# Entornos virtuales (¡Lo más importante en tu caso!)
+# Entornos virtuales
 venv/
 .venv/
 env/
